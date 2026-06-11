@@ -1,0 +1,27 @@
+# Visual Studio build artifacts
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+.vs/
+bin/
+obj/
+*.log
+ipch/
+*.aps
+*.pch
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+
+# Keep MinHook as submodule — don't ignore its folder
+# MinHook/
+
+# OS
+.DS_Store
+Thumbs.db
